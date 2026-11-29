@@ -349,6 +349,21 @@
                                                                                                                               },
                                                                                                           "url":  "https://github.com/Akiiray/vrc-avatar-toolkit-plus/releases/download/v0.3.0-preview.2/com.akiiray.vrc-avatar-toolkit-plus-v0.3.0-preview.2.zip",
                                                                                                           "zipSHA256":  "885ae170c3ce5085fd606cec1c2de2254cd919a5534bfbb6502230446ac5333d"
+                                                                                                      },
+                                                                                  "0.3.0-preview.3":  {
+                                                                                                          "name":  "com.akiiray.vrc-avatar-toolkit-plus",
+                                                                                                          "displayName":  "VRC Avatar Toolkit Plus",
+                                                                                                          "version":  "0.3.0-preview.3",
+                                                                                                          "unity":  "2022.3",
+                                                                                                          "description":  "VRChat avatar setup, maintenance, and debug tools.",
+                                                                                                          "author":  {
+                                                                                                                         "name":  "akiiray"
+                                                                                                                     },
+                                                                                                          "vpmDependencies":  {
+                                                                                                                                  "com.vrchat.avatars":  "\u003e=3.7.0"
+                                                                                                                              },
+                                                                                                          "url":  "https://github.com/Akiiray/vrc-avatar-toolkit-plus/releases/download/v0.3.0-preview.3/com.akiiray.vrc-avatar-toolkit-plus-v0.3.0-preview.3.zip",
+                                                                                                          "zipSHA256":  "638850b9e9f0442b5cbea4d676e164b2cf1fd58fafad2aa4f9df9f1dcd577726"
                                                                                                       }
                                                                               }
                                                              },
