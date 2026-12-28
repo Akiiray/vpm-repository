@@ -12,7 +12,7 @@ Toolkit / LiteKitは姉妹プロジェクトです。UI詳細はToolkit、非破
 
 文書整備の依頼からindexやRelease更新へ範囲を広げません。SemVer推奨は報告できますが、明示的なRelease / Version更新指示なしにPackage version、CHANGELOGのRelease version、tag、Release、asset、index、SHA256を変更しません。公開済みVersionを差し替えません。
 
-Release assetの実在、ZIP内package root、metadata、実ZIPから計算したSHA256を確認してからカタログを確定します。Source code ZIPや推測hashを使用しません。現行は手動ZIP作成・手動添付です。明示指示なしにZIP生成処理、GitHub Actions、release workflowを追加しません。
+Release assetの実在、ZIP内package root、metadata、実ZIPから計算したSHA256を確認してからカタログを確定します。Source code ZIPや推測hashを使用しません。ZIPの生成と公開は、ユーザーのPCにあるVPM Release Managerで行います。明示指示なしに別のZIP生成処理、GitHub Actions、release workflowを追加しません。
 
 ## 文書・レビュー
 

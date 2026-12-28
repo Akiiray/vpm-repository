@@ -15,10 +15,10 @@
 
 Toolkitは参照実装であり絶対的な完成形ではありません。共通原則、Toolkit固有編集仕様、改善余地のある現行UIを区別します。内部コードのコピーやShared Package新設を標準化しません。
 
-Package固有の詳細は次の正本へ委ねます。
+Package固有の詳細は次の正本へ委ねます。Package側の文書は、非公開の開発用リポジトリにあります。
 
-- [UI詳細規約](https://github.com/Akiiray/vrc-avatar-toolkit-plus/blob/main/Documentation~/UI_DESIGN_GUIDELINES.md)
-- [LiteKit DESIGN](https://github.com/Akiiray/vrc-avatar-litekit-plus/blob/main/docs/DESIGN.md)
-- [LiteKit SAFETY_POLICY](https://github.com/Akiiray/vrc-avatar-litekit-plus/blob/main/docs/SAFETY_POLICY.md)
-- [Parameter Compressor](https://github.com/Akiiray/vrc-avatar-litekit-plus/blob/main/docs/PARAMETER_COMPRESSION.md)
+- UI詳細規約: Toolkitの`Documentation~/UI_DESIGN_GUIDELINES.md`
+- LiteKit DESIGN: LiteKitの`docs/DESIGN.md`
+- LiteKit SAFETY_POLICY: LiteKitの`docs/SAFETY_POLICY.md`
+- Parameter Compressor: LiteKitの`docs/PARAMETER_COMPRESSION.md`
 - [責務とSource of Truth](ECOSYSTEM_ARCHITECTURE.md)
