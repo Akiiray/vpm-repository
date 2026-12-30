@@ -209,6 +209,30 @@
                                                                                                                     },
                                                                                                 "url":  "https://github.com/Akiiray/vpm-repository/releases/download/vrc-avatar-litekit-plus-v0.4.0/com.akiiray.vrc-avatar-litekit-plus-v0.4.0.zip",
                                                                                                 "zipSHA256":  "d7e9d4c1edb1eefc30d6bb0ec281db5a54af50a1a05dfbe25bfa458b196da4cd"
+                                                                                            },
+                                                                                  "0.4.1":  {
+                                                                                                "name":  "com.akiiray.vrc-avatar-litekit-plus",
+                                                                                                "displayName":  "VRC Avatar LiteKit Plus",
+                                                                                                "version":  "0.4.1",
+                                                                                                "unity":  "2022.3",
+                                                                                                "description":  "VRChat avatar diagnostics, parameter compression, and mobile conversion toolkit.",
+                                                                                                "author":  {
+                                                                                                               "name":  "akiiray"
+                                                                                                           },
+                                                                                                "keywords":  [
+                                                                                                                 "vrchat",
+                                                                                                                 "avatar",
+                                                                                                                 "optimization",
+                                                                                                                 "mobile",
+                                                                                                                 "vpm"
+                                                                                                             ],
+                                                                                                "license":  "MIT",
+                                                                                                "vpmDependencies":  {
+                                                                                                                        "com.vrchat.avatars":  "\u003e=3.7.0",
+                                                                                                                        "nadena.dev.ndmf":  "\u003e=1.6.0"
+                                                                                                                    },
+                                                                                                "url":  "https://github.com/Akiiray/vpm-repository/releases/download/vrc-avatar-litekit-plus-v0.4.1/com.akiiray.vrc-avatar-litekit-plus-v0.4.1.zip",
+                                                                                                "zipSHA256":  "6c2eae1bb89fc2c77c69982e76e72d1201d53825aa424ede160b2c0f9384cd34"
                                                                                             }
                                                                               }
                                                              },
